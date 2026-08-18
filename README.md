@@ -1,3 +1,5 @@
+
+
 # 写在前面
 
 > 文章在博客中会持续更新：https://www.ak47007.com/article/detail/nEJ7fm#/
@@ -438,7 +440,7 @@ GitHub在国内可能访问比较慢，我就将内容复制过来了。
 
 安装成功后，查看自己经常使用的功能是否正常，如果有问题需要自己查询文章解决。最后放几张配置图。
 
-![(images/image-20210925215047311.png)
+![image-20210925215047311](images/image-20210925215047311.png)
 
 ![image-20210925215101995](images/image-20210925215101995.png)
 
@@ -497,4 +499,3 @@ GitHub在国内可能访问比较慢，我就将内容复制过来了。
 > ```bash
 > Reg add HKLM\SYSTEM\CurrentControlSet\Control\TimeZoneInformation /v RealTimeIsUniversal /t REG_DWORD /d 1
 > ```
-
